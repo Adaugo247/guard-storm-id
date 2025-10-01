@@ -1,0 +1,7 @@
+# GuardStorm ID
+
+GuardStorm ID is a zero-knowledge identity verification system that enables selective disclosure of credentials without revealing underlying personal data. The platform allows users to prove specific attributes such as age verification, accredited investor status, or professional certifications while maintaining complete anonymity through advanced cryptographic techniques.
+
+The system leverages ring signatures combined with Merkle tree commitments and implements Circom circuits for zero-knowledge proofs with IPFS for distributed encrypted credential storage. Smart contracts feature a novel staking mechanism where reputation validators stake tokens on identity claims, while a unique Proof of Verification consensus mechanism rewards validators for accurately assessing credential authenticity. The multi-layered reputation protocol enables users to build context-specific trust scores across financial, professional, and social domains.
+
+GuardStorm ID provides seamless integration APIs that allow existing platforms to verify user credentials without storing personal information, making it ideal for DeFi protocols requiring KYC compliance and professional networks needing skill verification. Users maintain granular control over credential permissions and can instantly revoke access across all integrated platforms. The credential inheritance feature enables users to bootstrap trust in new contexts by selectively revealing aggregated reputation scores from established domains.
